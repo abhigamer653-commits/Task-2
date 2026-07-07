@@ -1,2 +1,8 @@
-# Task-2
-Developed a Spring Boot application connected to a relational database using Spring Data JPA. Designed a normalized database schema, managed version-controlled migrations with Flyway, seeded sample data, and configured database connectivity. Delivered migration scripts, configuration files, and sample SQL queries for testing and verification.
+🛠️ Tech stack table
+📁 Project structure
+🚀 How to run instructions
+📌 All 6 API endpoints with status codes
+📨 Sample request & response JSON
+✅ Validation rules table
+🧪 All curl commands
+📊 HTTP status codes explained
